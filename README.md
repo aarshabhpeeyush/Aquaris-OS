@@ -72,6 +72,20 @@ the iPad and computer are on the same Wi-Fi.
   iPad, files open the share sheet (save to Files or Photos).
 - **Continue where you left off**: what you had open on the other device shows as a card (and at
   the top of Spotlight); one click opens it here, in its own app if you have it.
+- **Add-ons** (the Add-ons app): change how Aquaris itself works. Each one has its own **Look**
+  settings, so you can style everything it adds.
+  - **Aqua Bar**: the top bar as a status bar made of modules (desktops, window title, clock,
+    weather, processor, memory, Wi-Fi, sound, battery…). Drag them between left, middle and right;
+    pick islands, a floating bar or full width; choose its colour, corners, text size and clock.
+  - **Tide Tiler**: a tiling window manager. Windows share the screen without overlapping
+    (dwindle, main + stack, columns, grid, one at a time). <kbd>Alt</kbd>+arrows (or H J K L)
+    moves between windows, <kbd>Alt</kbd>+<kbd>Shift</kbd>+arrows swaps them,
+    <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd> floats one, <kbd>Alt</kbd>+<kbd>1</kbd>…<kbd>9</kbd>
+    goes to a desktop. A coloured border shows the window you're using.
+  - **Ripple**: a keyboard launcher (<kbd>Alt</kbd>+<kbd>Space</kbd>). Type to find anything, or
+    use a keyword: `g` web, `yt` YouTube, `wiki`, `gh`, `=` sums, `>` run a command, `w` windows,
+    `x` close, `c` clipboard, `em` emoji, `t 5m tea` timer, `s` settings, `sys` system, `?` help.
+    What you pick often comes first.
 - **Theme Studio**: design your own look (light or dark, accent colour, glass tint and amount,
   window corners, icon shape, font and wallpaper) and save it as a theme. Your themes sync too.
 - **Window switcher**: hold <kbd>Alt</kbd>+<kbd>Shift</kbd> and press <kbd>T</kbd>. The window you
@@ -185,7 +199,8 @@ aquaris/          the desktop itself: one HTML page, its styles (Minimal, Aqua a
                   skins) and aquaris.js (windows, dock, apps, settings, system controls);
                   live.js (Now Playing, notifications, sync), extras.js (Arcade, snap
                   layouts, Capture), accounts.js, wallpapers.js, desk.js (widgets, Spaces,
-                  Spotlight, clipboard, mini player), share.js (AquaDrop, Continue), studio.js
+                  Spotlight, clipboard, mini player), share.js (AquaDrop, Continue), studio.js,
+                  addons.js (Aqua Bar, Tide Tiler, Ripple)
   system.ps1      the small Windows helper for Wi-Fi, Bluetooth, volume and brightness
                   (Linux and Mac use their own built-in tools)
 aquaris-ipad/     the iPad app (Swift): shows Aquaris, and lays real web views over its windows
