@@ -72,6 +72,14 @@ the iPad and computer are on the same Wi-Fi.
   iPad, files open the share sheet (save to Files or Photos).
 - **Continue where you left off**: what you had open on the other device shows as a card (and at
   the top of Spotlight); one click opens it here, in its own app if you have it.
+- **Aqua, the assistant (optional)**: its own app with chats, themed for every look. Bring your own
+  free [Groq](https://console.groq.com/keys) key (kept in the browser's password store on your
+  computer, never in Aquaris's settings or synced). Aqua can open and use your apps (YouTube,
+  Discord, Aeris tabs…), run Terminal commands, find files and change settings. It **asks first**
+  before anything big: every PC command, clicking or typing in apps, deleting, closing, Wi-Fi and
+  Bluetooth. Shows how much of your key's limit is left. <kbd>Alt</kbd>+<kbd>A</kbd> or `ai …` in Ripple.
+- **Terminal**: Aquaris commands (`help`, `open`, `windows`, `vol`, `ls`, `find`…) plus your computer's
+  own shell (PowerShell on Windows, bash on Linux and Mac).
 - **Add-ons** (the Add-ons app): change how Aquaris itself works. Each one has its own **Look**
   settings, so you can style everything it adds.
   - **Aqua Bar**: the top bar as a status bar made of modules (desktops, window title, clock,
@@ -200,7 +208,8 @@ aquaris/          the desktop itself: one HTML page, its styles (Minimal, Aqua a
                   live.js (Now Playing, notifications, sync), extras.js (Arcade, snap
                   layouts, Capture), accounts.js, wallpapers.js, desk.js (widgets, Spaces,
                   Spotlight, clipboard, mini player), share.js (AquaDrop, Continue), studio.js,
-                  addons.js (Aqua Bar, Tide Tiler, Ripple)
+                  addons.js (Aqua Bar, Tide Tiler, Ripple),
+                  picker.js, terminal.js, assistant.js (Aqua)
   system.ps1      the small Windows helper for Wi-Fi, Bluetooth, volume and brightness
                   (Linux and Mac use their own built-in tools)
 aquaris-ipad/     the iPad app (Swift): shows Aquaris, and lays real web views over its windows
