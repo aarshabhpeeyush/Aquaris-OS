@@ -72,12 +72,16 @@ the iPad and computer are on the same Wi-Fi.
   iPad, files open the share sheet (save to Files or Photos).
 - **Continue where you left off**: what you had open on the other device shows as a card (and at
   the top of Spotlight); one click opens it here, in its own app if you have it.
-- **Aqua, the assistant (optional)**: its own app with chats, themed for every look. Bring your own
-  free [Groq](https://console.groq.com/keys) key (kept in the browser's password store on your
-  computer, never in Aquaris's settings or synced). Aqua can open and use your apps (YouTube,
-  Discord, Aeris tabs…), run Terminal commands, find files and change settings. It **asks first**
-  before anything big: every PC command, clicking or typing in apps, deleting, closing, Wi-Fi and
-  Bluetooth. Shows how much of your key's limit is left. <kbd>Alt</kbd>+<kbd>A</kbd> or `ai …` in Ripple.
+- **Wallpaper menu** in the top bar: built-in wallpapers and your own pictures, one click to
+  change with a soft crossfade, and a slideshow. <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>]</kbd> /
+  <kbd>[</kbd> next and back, <kbd>\</kbd> random.
+- **Focus**: blur everything except the window you're using (shake the pointer or
+  <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>), with your own blur and darkness.
+- **Keyboard sounds**: the sound of a real mechanical keyboard as you type (linear, tactile,
+  clicky or typewriter).
+- **Prompter**: a teleprompter with smooth scrolling, speed, text size and mirror mode.
+- **PC Games**: start your computer's games from Aquaris; they're linked to it (minimise, come back
+  and close with Aquaris) and their play time is kept.
 - **Terminal**: Aquaris commands (`help`, `open`, `windows`, `vol`, `ls`, `find`…) plus your computer's
   own shell (PowerShell on Windows, bash on Linux and Mac).
 - **Add-ons** (the Add-ons app): change how Aquaris itself works. Each one has its own **Look**
@@ -209,7 +213,7 @@ aquaris/          the desktop itself: one HTML page, its styles (Minimal, Aqua a
                   layouts, Capture), accounts.js, wallpapers.js, desk.js (widgets, Spaces,
                   Spotlight, clipboard, mini player), share.js (AquaDrop, Continue), studio.js,
                   addons.js (Aqua Bar, Tide Tiler, Ripple),
-                  picker.js, terminal.js, assistant.js (Aqua)
+                  picker.js, terminal.js, browser.js, games.js, tools.js
   system.ps1      the small Windows helper for Wi-Fi, Bluetooth, volume and brightness
                   (Linux and Mac use their own built-in tools)
 aquaris-ipad/     the iPad app (Swift): shows Aquaris, and lays real web views over its windows
