@@ -80,6 +80,19 @@ the iPad and computer are on the same Wi-Fi.
 - **Keyboard sounds**: the sound of a real mechanical keyboard as you type (linear, tactile,
   clicky or typewriter).
 - **Prompter**: a teleprompter with smooth scrolling, speed, text size and mirror mode.
+- **Volume mixer** (the speaker in the top bar): the computer's volume, which speakers play it, a
+  volume and mute for each open app, and which microphone listens.
+- **Tidy** (in the task manager): cleans the web cache, old temporary files, the Recycle Bin, old
+  installers and idle apps, always asking first. **See what fills your drive…** opens Storage: a
+  map of every folder and file by size, big files, old files, duplicates (compared by their
+  contents) and each app's saved data. Files only ever go to the Recycle Bin.
+- **Files toolbox** (right-click in Files): convert pictures, compress to ZIP, rename many files at
+  once, Move to / Copy to, a new Markdown file and a file from what you copied.
+- **Capture editor**: record the screen (with your voice and camera if you like), then put the
+  recording in a window or laptop frame on a background, add your camera in a bubble, zoom in on
+  the parts that matter, trim it and export a new video.
+- **Island** (an add-on): a pill at the top middle that grows for music, timers, recordings,
+  charging and notifications. Point at it for controls; swipe sideways on it to skip tracks.
 - **PC Games**: start your computer's games from Aquaris; they're linked to it (minimise, come back
   and close with Aquaris) and their play time is kept.
 - **Terminal**: Aquaris commands (`help`, `open`, `windows`, `vol`, `ls`, `find`…) plus your computer's
