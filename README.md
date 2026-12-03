@@ -56,11 +56,17 @@ the iPad and computer are on the same Wi-Fi.
   the dock, with smooth animations. Your windows come back where you left them.
 - **A dock, a Mac-style menu bar and a start menu** (the grid button on the dock): a full-screen
   page of every app, with search.
-- **Spotlight searches everything**: <kbd>Ctrl</kbd>/<kbd>Alt</kbd> + <kbd>Space</kbd> finds apps,
-  settings, open windows and tabs, notes and to-dos, captures, files in your home folders and the
-  web, and does sums.
+- **App folders**, like on a phone: drag an app onto another (on the desktop or in the start menu)
+  to make a folder. Drag an app out of an open folder to take it out.
+- **Spotlight searches everything** (an add-on, on by default): <kbd>Ctrl</kbd>/<kbd>Alt</kbd> +
+  <kbd>Space</kbd> finds apps, settings, open windows and tabs, notes and to-dos, captures, files in
+  your home folders and the web, and does sums.
 - **Widgets**: right-click the desktop → *Add a widget*: clock, weather, calendar, quick note,
   Now Playing and to-do. Drag them by their title.
+- **Aeris inside Aquaris** follows what you pick in Aeris's Customize panel (tab layout, shape,
+  buttons, colours), has tab groups, and right-click on a link opens it in a new tab, window,
+  desktop or tab group. <kbd>Ctrl</kbd>+<kbd>Tab</kbd> shows pictures of your tabs, newest first:
+  hold <kbd>Ctrl</kbd>, tap <kbd>Tab</kbd> to move, let go to switch.
 - **Spaces**: several desktops, each with its own windows. Switch from the top bar, with
   <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>←</kbd>/<kbd>→</kbd>, or a three-finger swipe on the iPad.
 - **Clipboard history**: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> shows what you copied lately;
@@ -107,10 +113,6 @@ the iPad and computer are on the same Wi-Fi.
     moves between windows, <kbd>Alt</kbd>+<kbd>Shift</kbd>+arrows swaps them,
     <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd> floats one, <kbd>Alt</kbd>+<kbd>1</kbd>…<kbd>9</kbd>
     goes to a desktop. A coloured border shows the window you're using.
-  - **Ripple**: a keyboard launcher (<kbd>Alt</kbd>+<kbd>Space</kbd>). Type to find anything, or
-    use a keyword: `g` web, `yt` YouTube, `wiki`, `gh`, `=` sums, `>` run a command, `w` windows,
-    `x` close, `c` clipboard, `em` emoji, `t 5m tea` timer, `s` settings, `sys` system, `?` help.
-    What you pick often comes first.
 - **Theme Studio**: design your own look (light or dark, accent colour, glass tint and amount,
   window corners, icon shape, font and wallpaper) and save it as a theme. Your themes sync too.
 - **Window switcher**: hold <kbd>Alt</kbd>+<kbd>Shift</kbd> and press <kbd>T</kbd>. The window you
@@ -225,7 +227,7 @@ aquaris/          the desktop itself: one HTML page, its styles (Minimal, Aqua a
                   live.js (Now Playing, notifications, sync), extras.js (Arcade, snap
                   layouts, Capture), accounts.js, wallpapers.js, desk.js (widgets, Spaces,
                   Spotlight, clipboard, mini player), share.js (AquaDrop, Continue), studio.js,
-                  addons.js (Aqua Bar, Tide Tiler, Ripple),
+                  addons.js (Aqua Bar, Tide Tiler, Spotlight),
                   picker.js, terminal.js, browser.js, games.js, tools.js
   system.ps1      the small Windows helper for Wi-Fi, Bluetooth, volume and brightness
                   (Linux and Mac use their own built-in tools)
