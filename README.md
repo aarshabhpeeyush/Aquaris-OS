@@ -23,6 +23,21 @@ Aquaris is built into **[Aeris](https://github.com/aarshabhpeeyush/aero-browser)
 based on Firefox. On a computer, Aeris *is* the engine underneath Aquaris, and the real Aeris
 browser opens inside it as one of its apps.
 
+### Not a new-tab page: a desktop on Firefox's engine
+
+Lots of "web desktops" are a **Google Chrome extension** that swaps your new-tab page for a pretty
+screen. They live inside one Chrome tab, can't run real apps in windows, and Chrome decides what
+they may do.
+
+Aquaris is different. It runs on **Gecko**, Firefox's own engine (the part that draws web pages
+and runs them), so it is its own program, not something inside Chrome:
+
+- every app gets a **real window** with its own web engine view, not a picture inside a tab;
+- it can do **system things** a tab can't: Wi-Fi, Bluetooth, volume, brightness, your files,
+  starting your PC games, screenshots and screen recording;
+- **Firefox extensions** like uBlock Origin work across the whole desktop at once;
+- it doesn't depend on Google: Gecko is made by Mozilla, a non-profit.
+
 ## Download
 
 Get the files from the **[latest release](../../releases/latest)**.
@@ -61,15 +76,19 @@ the iPad and computer are on the same Wi-Fi.
   slideshow, and videos carry on where you stopped. Files opens media in it.
 - **A first-time tour** shows the everyday things and the shortcuts; after each update a small
   *What's new* window says what was added (both are in the Aquaris menu too).
-- **Firefox extensions**: Add-ons → *Browser extensions* finds and adds extensions like uBlock
-  Origin and Dark Reader from addons.mozilla.org, and says in plain words what each may do first.
+- **Firefox extensions**: Aqua Store → *Extensions* finds and adds extensions like uBlock Origin and
+  Dark Reader from addons.mozilla.org, and says in plain words what each may do first. They work
+  everywhere in Aquaris: every app, window and Aeris tab.
+- **Internet speed test** in the Wi-Fi menu: download, upload and ping, like fast.com.
 - **A Bauhaus clock**: three faces (shapes, rings, blocks) in four colour sets, with a stopwatch
   and timer.
 - **The Aquaris pointer** is on by default, stays the same inside app windows, and turns into a
   hand over links and buttons. You can use your own picture instead.
-- **More web apps** in AquaApps that do the job of computer programs: Microsoft 365, Google
-  Sheets and Slides, Canva, Excalidraw, draw.io, Clipchamp, AudioMass, BandLab, Squoosh, PDF24,
-  ezyZip, Desmos, Tinkercad, Python (JupyterLite), Scratch and more.
+- **More web apps** in the Aqua Store that do the job of computer programs, sorted into sections and
+  private where possible: CryptPad, Proton Mail, Calendar and Drive, Standard Notes, BentoPDF,
+  Jitsi Meet, Penpot, Ente Photos, OpenStreetMap, Bitwarden; plus Teams, Classroom, Meet, Canva,
+  StreamYard (instead of OBS), Excalidraw, draw.io, AudioMass, BandLab, Squoosh, Desmos,
+  Tinkercad, Python (JupyterLite), Scratch, and Claude, Gemini and ChatGPT.
 - **App folders**, like on a phone: drag an app onto another (on the desktop or in the start menu)
   to make a folder. Drag an app out of an open folder to take it out.
 - **Spotlight searches everything** (an add-on, on by default): <kbd>Ctrl</kbd>/<kbd>Alt</kbd> +
@@ -136,8 +155,8 @@ the iPad and computer are on the same Wi-Fi.
   Google Docs, Photopea, OpenCut, VS Code, and you can add any website as an app, with its own icon
   (there's an icon maker).
 - **Aquaris's own apps**, made by Aquaris with nothing from the internet: Files (like Windows File
-  Explorer, with Quick access), Notepad, Calculator, Clock, Paint, Weather, and **AquaApps**, the
-  store to get more.
+  Explorer, with Quick access), Notepad, Calculator, Clock, Paint, Weather, and the **Aqua Store**,
+  to get more apps and extensions.
 - **Now Playing**: whatever is playing music or video (YouTube Music, YouTube, an Aeris tab) shows
   in the top bar with ⏮ ⏯ ⏭, even when its window is minimised. Click it for a bigger card.
 - **Notifications**: apps show red unread badges on the dock and desktop (from "(3) Discord" style
