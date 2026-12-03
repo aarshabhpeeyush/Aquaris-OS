@@ -56,6 +56,20 @@ the iPad and computer are on the same Wi-Fi.
   the dock, with smooth animations. Your windows come back where you left them.
 - **A dock, a Mac-style menu bar and a start menu** (the grid button on the dock): a full-screen
   page of every app, with search.
+- **Aqua Player**: videos, music and photos in one app. A playlist, repeat and shuffle, speed,
+  subtitles (it finds a matching .srt by itself), snapshots, a music visualiser, photo zoom and a
+  slideshow, and videos carry on where you stopped. Files opens media in it.
+- **A first-time tour** shows the everyday things and the shortcuts; after each update a small
+  *What's new* window says what was added (both are in the Aquaris menu too).
+- **Firefox extensions**: Add-ons → *Browser extensions* finds and adds extensions like uBlock
+  Origin and Dark Reader from addons.mozilla.org, and says in plain words what each may do first.
+- **A Bauhaus clock**: three faces (shapes, rings, blocks) in four colour sets, with a stopwatch
+  and timer.
+- **The Aquaris pointer** is on by default, stays the same inside app windows, and turns into a
+  hand over links and buttons. You can use your own picture instead.
+- **More web apps** in AquaApps that do the job of computer programs: Microsoft 365, Google
+  Sheets and Slides, Canva, Excalidraw, draw.io, Clipchamp, AudioMass, BandLab, Squoosh, PDF24,
+  ezyZip, Desmos, Tinkercad, Python (JupyterLite), Scratch and more.
 - **App folders**, like on a phone: drag an app onto another (on the desktop or in the start menu)
   to make a folder. Drag an app out of an open folder to take it out.
 - **Spotlight searches everything** (an add-on, on by default): <kbd>Ctrl</kbd>/<kbd>Alt</kbd> +
@@ -227,7 +241,8 @@ aquaris/          the desktop itself: one HTML page, its styles (Minimal, Aqua a
                   live.js (Now Playing, notifications, sync), extras.js (Arcade, snap
                   layouts, Capture), accounts.js, wallpapers.js, desk.js (widgets, Spaces,
                   Spotlight, clipboard, mini player), share.js (AquaDrop, Continue), studio.js,
-                  addons.js (Aqua Bar, Tide Tiler, Spotlight),
+                  addons.js (Aqua Bar, Tide Tiler, Spotlight), media.js (Aqua Player), tour.js (tour, What's new),
+                  extensions.js (Firefox extensions),
                   picker.js, terminal.js, browser.js, games.js, tools.js
   system.ps1      the small Windows helper for Wi-Fi, Bluetooth, volume and brightness
                   (Linux and Mac use their own built-in tools)
